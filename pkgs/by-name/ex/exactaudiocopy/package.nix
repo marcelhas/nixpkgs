@@ -21,8 +21,8 @@ let
   };
 
   cygwin = fetchurl {
-    url = "https://mirrors.kernel.org/sourceware/cygwin/x86_64/release/cygwin/cygwin-3.6.6-1-x86_64.tar.xz";
-    hash = "sha256-xcgYjfVB9dF0twGC1ww7r4NCPHT/+aEk1CMmS7ndJuA=";
+    url = "https://mirrors.kernel.org/sourceware/cygwin/x86_64/release/cygwin/cygwin-3.6.10-1-x86_64.tar.xz";
+    hash = "sha256-Uq2RgntGEa7oKzJceAOMsZmoUIxinDZRM3O+oSQXB+g=";
   };
 
   patched_eac = stdenv.mkDerivation {
